@@ -1,39 +1,25 @@
 <!doctype html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#123d2b" />
-  <title>PG Receptionist | PT Pradiksi Gunatama</title>
-  <style>
-    :root{--forest:#0b2f20;--green:#123d2b;--emerald:#1f8053;--mint:#e4f1e8;--bg:#edf3ee;--ink:#173326}
-    *{box-sizing:border-box}html,body{margin:0;height:100%;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink)}
-    .shell{height:100%;display:flex;flex-direction:column;background:radial-gradient(circle at top right,#d8eadc 0,transparent 30%),var(--bg)}
-    header{height:72px;flex-shrink:0;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(110deg,var(--forest),var(--green) 55%,var(--emerald));color:white;box-shadow:0 5px 20px #0b2f2020}
-    .brand{display:flex;align-items:center;gap:13px}.brand img{height:46px;width:58px;object-fit:contain;background:#fff;border-radius:10px;padding:3px}
-    .brand strong{font-size:15px;letter-spacing:.04em}.brand small{display:block;font-size:10px;opacity:.8;margin-top:4px;letter-spacing:.1em}
-    .status{font-size:12px;display:flex;align-items:center;gap:8px;background:#ffffff18;padding:10px 13px;border:1px solid #ffffff25;border-radius:20px}
-    .dot{height:8px;width:8px;border-radius:50%;background:#8ee2ae;box-shadow:0 0 0 4px #8ee2ae22}
-    main{flex:1;min-height:0;padding:12px}
-    .framebox{height:100%;overflow:hidden;border:1px solid #d6e4da;border-radius:15px;background:#fff;box-shadow:0 12px 34px #153d2b12}
-    iframe{width:100%;height:100%;border:0;display:block;background:#f4f7f5}
-    footer{height:26px;flex-shrink:0;text-align:center;font-size:10px;color:#678071;padding:5px;letter-spacing:.05em}
-    @media(max-width:600px){header{height:62px;padding:9px 12px}.brand img{height:38px;width:48px}.brand strong{font-size:12px}.brand small{font-size:8px}.status{font-size:10px;padding:8px}main{padding:5px}.framebox{border-radius:8px}footer{height:22px}}
-  </style>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#103b29"><title>PG Receptionist | PT Pradiksi Gunatama</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;font-family:Inter,"Segoe UI",Arial,sans-serif;background:#edf2ee;color:#183326}
+body{overflow:hidden}.topbar{height:70px;padding:10px 22px;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(115deg,#082719 0%,#12452f 55%,#1e7650 100%);box-shadow:0 4px 18px #092b1c26;color:#fff}
+.brand{display:flex;align-items:center;gap:13px}.brand img{width:58px;height:48px;object-fit:contain;background:#fff;border-radius:10px;padding:4px}.brand b{font-size:14px;letter-spacing:.06em}.brand small{display:block;font-size:10px;opacity:.78;margin-top:4px;letter-spacing:.12em}
+.badge{border:1px solid #ffffff35;background:#ffffff15;padding:9px 13px;border-radius:22px;font-size:11px;display:flex;align-items:center;gap:8px}.dot{height:7px;width:7px;border-radius:50%;background:#9ae6b4;box-shadow:0 0 0 4px #9ae6b422}
+main{height:calc(100% - 92px);padding:10px 12px 8px;background:radial-gradient(ellipse at top right,#dcebe0 0,transparent 35%),#edf2ee}
+.frame{height:100%;overflow:hidden;border:1px solid #d5e2d8;border-radius:14px;background:#fff;box-shadow:0 10px 30px #18332612}
+iframe{display:block;width:100%;height:100%;border:0;background:#f5f7f5}
+footer{height:22px;text-align:center;padding:5px;font-size:9px;letter-spacing:.09em;color:#6c8274}
+@media(max-width:600px){.topbar{height:60px;padding:8px 12px}.brand img{width:45px;height:38px}.brand b{font-size:11px}.brand small{font-size:8px}.badge{font-size:9px;padding:7px 9px}main{height:calc(100% - 82px);padding:5px}.frame{border-radius:8px}footer{font-size:8px}}
+</style>
 </head>
 <body>
-<div class="shell">
-  <header>
-    <div class="brand">
-      <img src="pg-logo.png" alt="Logo PG Pradiksi" />
-      <div><strong>PG RECEPTIONIST</strong><small>PT PRADIKSI GUNATAMA</small></div>
-    </div>
-    <div class="status"><i class="dot"></i> Corporate Guest Management</div>
-  </header>
-  <main><div class="framebox">
-    <iframe title="PG Receptionist Application" src="https://script.google.com/macros/s/AKfycbyYTfnHl6bogdWqpq4GPfblS1l_fHY9_q5UcLesLs-EOT9lrvc_1sZqFpKhD8SCd38D5Q/exec" allow="clipboard-read; clipboard-write"></iframe>
-  </div></main>
-  <footer>PT PRADIKSI GUNATAMA • CORPORATE RECEPTION • INTERNAL GUEST MANAGEMENT</footer>
-</div>
-</body>
-</html>
+<header class="topbar">
+<div class="brand"><img src="./pg-logo.png" alt="Logo resmi PG Pradiksi Gunatama"><div><b>PG RECEPTIONIST</b><small>PT PRADIKSI GUNATAMA</small></div></div>
+<div class="badge"><span class="dot"></span> Corporate Guest Management</div>
+</header>
+<main><div class="frame"><iframe title="PG Receptionist" src="https://script.google.com/macros/s/AKfycbyYTfnHl6bogdWqpq4GPfblS1l_fHY9_q5UcLesLs-EOT9lrvc_1sZqFpKhD8SCd38D5Q/exec" allow="clipboard-read; clipboard-write"></iframe></div></main>
+<footer>PT PRADIKSI GUNATAMA • CORPORATE RECEPTION • GUEST MANAGEMENT SYSTEM</footer>
+</body></html>
