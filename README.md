@@ -1,4 +1,7 @@
-# PG Receptionist — Vercel logo fix
-Includes the official PG logo provided by the user, converted to `pg-logo.png`, and a polished forest-green corporate header.
+# PG Receptionist — Mobile-friendly Vercel wrapper
 
-Upload `index.html` and `pg-logo.png` to the existing GitHub repository (replace the old files), then let Vercel redeploy automatically. The Apps Script backend and Google Sheet database remain unchanged.
+Responsive shell with official PG logo, forest-green corporate branding, mobile viewport and safe-area support. The existing Apps Script app is embedded and remains the backend; Google Sheet database is unchanged.
+
+Replace `index.html` and `pg-logo.png` in your existing GitHub repo, then Vercel redeploys automatically.
+
+Note: This makes the Vercel outer page responsive. The embedded Apps Script UI itself must also be responsive on its own for optimal mobile experience.

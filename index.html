@@ -1,25 +1,52 @@
 <!doctype html>
 <html lang="id">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#103b29"><title>PG Receptionist | PT Pradiksi Gunatama</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#103b29">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>PG Receptionist | PT Pradiksi Gunatama</title>
 <style>
-*{box-sizing:border-box}html,body{margin:0;height:100%;font-family:Inter,"Segoe UI",Arial,sans-serif;background:#edf2ee;color:#183326}
-body{overflow:hidden}.topbar{height:70px;padding:10px 22px;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(115deg,#082719 0%,#12452f 55%,#1e7650 100%);box-shadow:0 4px 18px #092b1c26;color:#fff}
-.brand{display:flex;align-items:center;gap:13px}.brand img{width:58px;height:48px;object-fit:contain;background:#fff;border-radius:10px;padding:4px}.brand b{font-size:14px;letter-spacing:.06em}.brand small{display:block;font-size:10px;opacity:.78;margin-top:4px;letter-spacing:.12em}
-.badge{border:1px solid #ffffff35;background:#ffffff15;padding:9px 13px;border-radius:22px;font-size:11px;display:flex;align-items:center;gap:8px}.dot{height:7px;width:7px;border-radius:50%;background:#9ae6b4;box-shadow:0 0 0 4px #9ae6b422}
-main{height:calc(100% - 92px);padding:10px 12px 8px;background:radial-gradient(ellipse at top right,#dcebe0 0,transparent 35%),#edf2ee}
-.frame{height:100%;overflow:hidden;border:1px solid #d5e2d8;border-radius:14px;background:#fff;box-shadow:0 10px 30px #18332612}
+:root{--forest:#082719;--green:#12452f;--emerald:#1e7650;--line:#d5e2d8}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;font-family:Inter,"Segoe UI",Arial,sans-serif;background:#edf2ee;color:#183326}
+body{overflow:hidden}
+.topbar{height:70px;padding:10px 22px;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(115deg,var(--forest),var(--green) 55%,var(--emerald));box-shadow:0 4px 18px #092b1c26;color:#fff}
+.brand{display:flex;align-items:center;gap:13px;min-width:0}.brand img{width:58px;height:48px;object-fit:contain;background:#fff;border-radius:10px;padding:4px;flex-shrink:0}.brand b{font-size:14px;letter-spacing:.06em;white-space:nowrap}.brand small{display:block;font-size:10px;opacity:.78;margin-top:4px;letter-spacing:.12em;white-space:nowrap}
+.badge{border:1px solid #ffffff35;background:#ffffff15;padding:9px 13px;border-radius:22px;font-size:11px;display:flex;align-items:center;gap:8px;white-space:nowrap}.dot{height:7px;width:7px;border-radius:50%;background:#9ae6b4;box-shadow:0 0 0 4px #9ae6b422;flex-shrink:0}
+main{height:calc(100dvh - 92px);padding:10px 12px 8px;background:radial-gradient(ellipse at top right,#dcebe0 0,transparent 35%),#edf2ee}
+.frame{height:100%;overflow:hidden;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:0 10px 30px #18332612}
 iframe{display:block;width:100%;height:100%;border:0;background:#f5f7f5}
 footer{height:22px;text-align:center;padding:5px;font-size:9px;letter-spacing:.09em;color:#6c8274}
-@media(max-width:600px){.topbar{height:60px;padding:8px 12px}.brand img{width:45px;height:38px}.brand b{font-size:11px}.brand small{font-size:8px}.badge{font-size:9px;padding:7px 9px}main{height:calc(100% - 82px);padding:5px}.frame{border-radius:8px}footer{font-size:8px}}
+@media(max-width:700px){
+  body{overflow:hidden}
+  .topbar{height:58px;padding:7px 10px;gap:8px}
+  .brand{gap:8px}.brand img{width:42px;height:38px;padding:3px;border-radius:8px}
+  .brand b{font-size:10px;letter-spacing:.03em}.brand small{font-size:7px;letter-spacing:.06em;margin-top:3px}
+  .badge{font-size:8px;padding:7px 8px;gap:6px;max-width:45vw;overflow:hidden;text-overflow:ellipsis}
+  main{height:calc(100dvh - 76px);padding:4px;background:#edf2ee}
+  .frame{border-radius:7px;border:1px solid #d5e2d8}
+  footer{display:none}
+}
+@media(max-width:380px){
+  .brand img{width:36px;height:34px}
+  .brand b{font-size:9px}.brand small{font-size:6.5px}
+  .badge{max-width:40vw;font-size:7px}
+}
 </style>
 </head>
 <body>
 <header class="topbar">
-<div class="brand"><img src="./pg-logo.png" alt="Logo resmi PG Pradiksi Gunatama"><div><b>PG RECEPTIONIST</b><small>PT PRADIKSI GUNATAMA</small></div></div>
-<div class="badge"><span class="dot"></span> Corporate Guest Management</div>
+  <div class="brand">
+    <img src="./pg-logo.png" alt="Logo resmi PG Pradiksi Gunatama">
+    <div><b>PG RECEPTIONIST</b><small>PT PRADIKSI GUNATAMA</small></div>
+  </div>
+  <div class="badge"><span class="dot"></span> Corporate Guest Management</div>
 </header>
-<main><div class="frame"><iframe title="PG Receptionist" src="https://script.google.com/macros/s/AKfycbyYTfnHl6bogdWqpq4GPfblS1l_fHY9_q5UcLesLs-EOT9lrvc_1sZqFpKhD8SCd38D5Q/exec" allow="clipboard-read; clipboard-write"></iframe></div></main>
+<main><div class="frame">
+  <iframe title="PG Receptionist" src="https://script.google.com/macros/s/AKfycbyYTfnHl6bogdWqpq4GPfblS1l_fHY9_q5UcLesLs-EOT9lrvc_1sZqFpKhD8SCd38D5Q/exec" allow="clipboard-read; clipboard-write"></iframe>
+</div></main>
 <footer>PT PRADIKSI GUNATAMA • CORPORATE RECEPTION • GUEST MANAGEMENT SYSTEM</footer>
-</body></html>
+</body>
+</html>
